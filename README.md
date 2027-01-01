@@ -34,6 +34,8 @@ The real thing, under a load test:
 
 ## Experience
 
+<img src="assets/journey.svg" width="100%" alt="Journey: B.Tech at IIIT Senapati, Manipur from 2022; Data Science Intern at slice, February 2025; Analyst Intern at Signzy, November 2025; Data Science Intern at Rupeeflo, January 2026; AI/ML Engineer at Express Analytics, June 2026.">
+
 - **AI/ML Engineer, Express Analytics** (Jun 2026 to present). AI agents and the services around them, with LangGraph, FastAPI and Docker.
 - **Data Science Intern, Rupeeflo** (Jan to Jun 2026). Built an automated passport verification system using computer vision, OCR and vision-language models.
 - **Analyst Intern, Signzy** (Nov 2025 to Jan 2026). Analysed KYB datasets for business verification workflows.
@@ -41,9 +43,14 @@ The real thing, under a load test:
 
 ## Skills
 
-- **LLM systems:** AI agents (LangGraph, Google ADK, MCP), RAG (LlamaIndex, LangChain, FAISS), fine-tuning, inference
-- **Machine learning:** PyTorch, deep learning, computer vision, OCR, speech recognition, classical ML
-- **Engineering:** Python, FastAPI, SQL, Docker, Kubernetes, MLflow, Git
+<img src="assets/skills.svg" width="100%" alt="Skills. LLM systems: AI agents, LangGraph, Google ADK, MCP, RAG, LlamaIndex, LangChain, FAISS, fine-tuning, inference. Machine learning: PyTorch, deep learning, computer vision, OCR, speech recognition, classical ML. Engineering: Python, FastAPI, SQL, Docker, Kubernetes, MLflow, Git.">
+
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pratikkodag/pratikkodag/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/pratikkodag/pratikkodag/output/snake.svg" width="100%" alt="My GitHub contribution graph, drawn as an animation.">
+</picture>
 
 ## Contact
 
