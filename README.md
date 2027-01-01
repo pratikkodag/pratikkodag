@@ -2,8 +2,6 @@
 
 I work at Express Analytics on AI agents, and in my own time I'm writing an inference engine from scratch to understand what happens between a prompt and a token. Before this I interned in data science at Rupeeflo, slice and Signzy. B.Tech, IIIT Senapati, Manipur (2026).
 
-## Experience
-
 <img src="assets/experience.svg" width="100%" alt="Experience. AI/ML Engineer at Express Analytics, June 2026 to present. Data Science Intern at Rupeeflo, January to June 2026. Analyst Intern at Signzy, November 2025 to January 2026. Data Science Intern at slice, February to August 2025. B.Tech at IIIT Senapati, Manipur, 2022 to 2026.">
 
 <details>
@@ -46,8 +44,6 @@ The real thing, under a load test:
 | [AI-Travel-planner](https://github.com/pratikkodag/AI-Travel-planner) | Multi-agent trip planner that researches, drafts an itinerary and waits for human approval before finalising | LangGraph, FastAPI, Groq, Pydantic |
 | [DataDiagnostics](https://github.com/pratikkodag/DataDiagnostics) | Data quality checks, statistical tests and interactive charts for a dataset | Python, Streamlit, Docker |
 | [stock_price_prediction](https://github.com/pratikkodag/stock_price_prediction) | Stock analysis and forecasting with technical indicators | Python, time-series models |
-
-## Skills
 
 <img src="assets/skills.svg" width="100%" alt="Skills. LLM systems: AI agents, LangGraph, Google ADK, MCP, RAG, LlamaIndex, LangChain, FAISS, fine-tuning, inference. Machine learning: PyTorch, deep learning, computer vision, OCR, speech recognition, classical ML. Engineering: Python, FastAPI, SQL, Docker, Kubernetes, MLflow, Git.">
 
