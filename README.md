@@ -1,43 +1,50 @@
-<h1 align="center">Hi 👋, I'm Pratik kodag</h1>
-<h3 align="center">A Aspiring Data Scientist</h3>
+<img src="assets/header.svg" width="100%" alt="Pratik Kodag. AI/ML engineer. I build LLM agents and retrieval pipelines, and the inference engine underneath them.">
 
-👨‍💻 About Me
+I work at Express Analytics on AI agents, and in my own time I'm writing an inference engine from scratch to understand what happens between a prompt and a token. Before this I interned in data science at Rupeeflo, slice and Signzy. B.Tech, IIIT Senapati, Manipur (2026).
 
-I’m Pratik Kodag, a passionate **Data Science** enthusiast with expertise in **machine learning, Deep learning,data analytics, and NLP. Proficient in Python, C++, and data tools like Pandas and SQL**, I thrive on applying data-driven approaches to solve real-world problems.
+## What I'm building
 
-💡 With hands-on experience in building **AI chatbots and ML models**, I’m focused on leveraging data to drive innovation and empower decision-making for business growth.
+### [llmcarpool](https://github.com/pratikkodag/llmcarpool)
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=pratikkodag&label=Profile%20views&color=0e75b6&style=flat" alt="pratikkodag" /> </p>
+A small LLM inference engine with continuous batching, written from scratch on PyTorch. Requests share one pass through the model and hop in and out at different times, like a carpool.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=pratikkodag" alt="pratikkodag" /></a> </p>
+```bash
+pip install llmcarpool
+llmcarpool HuggingFaceTB/SmolLM2-135M-Instruct
+```
 
-<p align="left"> <a href="https://twitter.com/kodag_pratik" target="blank"><img src="https://img.shields.io/twitter/follow/kodag_pratik?logo=twitter&style=for-the-badge" alt="kodag_pratik" /></a> </p>
+- An OpenAI-compatible server, a live dashboard, and an MCP server so an agent can measure and tune it
+- Outputs are tested against the Hugging Face reference; batching never changes what a request gets back
+- 95 tests on Linux and Windows, and a [public roadmap](https://github.com/pratikkodag/llmcarpool/issues/39)
 
-- 💡   Project 1:- [Real Time Stock Price Prediction Using Time Series Forcasting](https://github.com/pratikkodag/stock_price_prediction)
+<img src="assets/batching.svg" width="100%" alt="Animation of continuous batching: six slots each run a request, and a finished request frees its slot at once for the next one.">
 
-- 🔭 Project 2:- [DataDigonastic](https://github.com/pratikkodag/DataDiagnostics)
+The real thing, under a load test:
 
-- 👯 Project 3:- [AI chatbot](https://github.com/pratikkodag/chatbot)
+![llmcarpool dashboard under load](https://raw.githubusercontent.com/pratikkodag/llmcarpool/main/docs/dashboard.png)
 
-- 🤝Project 4:- [text summarizer](https://github.com/pratikkodag/text_summarization)
+## Other projects
 
-- 📫 How to reach me **kodagpratik1@gmail.com**
+| Project | What it does | Built with |
+|---|---|---|
+| [SQL-AGENT](https://github.com/pratikkodag/SQL-AGENT) | Answers natural-language questions about portfolio data by planning and running read-only SQL, with an evaluation set | Python, SQLite, Streamlit |
+| [AI-Travel-planner](https://github.com/pratikkodag/AI-Travel-planner) | Multi-agent trip planner that researches, drafts an itinerary and waits for human approval before finalising | LangGraph, FastAPI, Groq, Pydantic |
+| [DataDiagnostics](https://github.com/pratikkodag/DataDiagnostics) | Data quality checks, statistical tests and interactive charts for a dataset | Python, Streamlit, Docker |
+| [stock_price_prediction](https://github.com/pratikkodag/stock_price_prediction) | Stock analysis and forecasting with technical indicators | Python, time-series models |
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/kodag_pratik" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="kodag_pratik" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/pratik kodag" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="pratik kodag" height="30" width="40" /></a>
-<a href="https://kaggle.com/pratikkodag" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="pratikkodag" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/kodagpratik1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="kodagpratik1" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/sambhajirkodag" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="sambhajirkodag" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/kodagpr64mw" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="kodagpr64mw" height="30" width="40" /></a>
-</p>
+## Experience
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+- **AI/ML Engineer, Express Analytics** (Jun 2026 to present). AI agents and the services around them, with LangGraph, FastAPI and Docker.
+- **Data Science Intern, Rupeeflo** (Jan to Jun 2026). Built an automated passport verification system using computer vision, OCR and vision-language models.
+- **Analyst Intern, Signzy** (Nov 2025 to Jan 2026). Analysed KYB datasets for business verification workflows.
+- **Data Science Intern, slice** (Feb to Aug 2025). Built and deployed a bot for querying RBI regulations with LlamaIndex, FAISS and Azure OpenAI.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=pratikkodag&show_icons=true&locale=en&layout=compact" alt="pratikkodag" /></p>
+## Skills
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=pratikkodag&show_icons=true&locale=en" alt="pratikkodag" /></p>
+- **LLM systems:** AI agents (LangGraph, Google ADK, MCP), RAG (LlamaIndex, LangChain, FAISS), fine-tuning, inference
+- **Machine learning:** PyTorch, deep learning, computer vision, OCR, speech recognition, classical ML
+- **Engineering:** Python, FastAPI, SQL, Docker, Kubernetes, MLflow, Git
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=pratikkodag&" alt="pratikkodag" /></p>
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/pratik-kodag) · kodagpratik1@gmail.com
