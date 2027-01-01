@@ -2,6 +2,21 @@
 
 I work at Express Analytics on AI agents, and in my own time I'm writing an inference engine from scratch to understand what happens between a prompt and a token. Before this I interned in data science at Rupeeflo, slice and Signzy. B.Tech, IIIT Senapati, Manipur (2026).
 
+## Experience
+
+<img src="assets/experience.svg" width="100%" alt="Experience. AI/ML Engineer at Express Analytics, June 2026 to present. Data Science Intern at Rupeeflo, January to June 2026. Analyst Intern at Signzy, November 2025 to January 2026. Data Science Intern at slice, February to August 2025. B.Tech at IIIT Senapati, Manipur, 2022 to 2026.">
+
+<details>
+<summary>Experience as text</summary>
+
+- **AI/ML Engineer, Express Analytics** (Jun 2026 to present). AI agents and the services around them, with LangGraph, FastAPI and Docker.
+- **Data Science Intern, Rupeeflo** (Jan to Jun 2026). Built an automated passport verification system using computer vision, OCR and vision-language models.
+- **Analyst Intern, Signzy** (Nov 2025 to Jan 2026). Analysed KYB datasets for business verification workflows.
+- **Data Science Intern, slice** (Feb to Aug 2025). Built and deployed a bot for querying RBI regulations with LlamaIndex, FAISS and Azure OpenAI.
+- **B.Tech, IIIT Senapati, Manipur** (2022 to 2026).
+
+</details>
+
 ## What I'm building
 
 ### [llmcarpool](https://github.com/pratikkodag/llmcarpool)
@@ -31,15 +46,6 @@ The real thing, under a load test:
 | [AI-Travel-planner](https://github.com/pratikkodag/AI-Travel-planner) | Multi-agent trip planner that researches, drafts an itinerary and waits for human approval before finalising | LangGraph, FastAPI, Groq, Pydantic |
 | [DataDiagnostics](https://github.com/pratikkodag/DataDiagnostics) | Data quality checks, statistical tests and interactive charts for a dataset | Python, Streamlit, Docker |
 | [stock_price_prediction](https://github.com/pratikkodag/stock_price_prediction) | Stock analysis and forecasting with technical indicators | Python, time-series models |
-
-## Experience
-
-<img src="assets/journey.svg" width="100%" alt="Journey: B.Tech at IIIT Senapati, Manipur from 2022; Data Science Intern at slice, February 2025; Analyst Intern at Signzy, November 2025; Data Science Intern at Rupeeflo, January 2026; AI/ML Engineer at Express Analytics, June 2026.">
-
-- **AI/ML Engineer, Express Analytics** (Jun 2026 to present). AI agents and the services around them, with LangGraph, FastAPI and Docker.
-- **Data Science Intern, Rupeeflo** (Jan to Jun 2026). Built an automated passport verification system using computer vision, OCR and vision-language models.
-- **Analyst Intern, Signzy** (Nov 2025 to Jan 2026). Analysed KYB datasets for business verification workflows.
-- **Data Science Intern, slice** (Feb to Aug 2025). Built and deployed a bot for querying RBI regulations with LlamaIndex, FAISS and Azure OpenAI.
 
 ## Skills
 
